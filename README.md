@@ -99,11 +99,15 @@ If another module renders damage numbers separately (e.g. visual FX modules), th
 
 ---
 
-## 📦 Installation
+## Installation
 
-### Method 1 — Manifest URL
+### Manifest URL
 
 1. Open Foundry Setup
 2. Go to **Add-on Modules**
 3. Click **Install Module**
 4. Paste the manifest URL
+
+## License
+
+MIT License
