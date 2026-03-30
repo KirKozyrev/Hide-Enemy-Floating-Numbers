@@ -1,0 +1,44 @@
+{
+  "id": "hide-enemy-floating-numbers",
+  "title": "Hide Enemy Floating Numbers",
+  "description": "Hide or mask floating damage/healing numbers for non-GM users based on token relationship.",
+  "version": "2.3.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13.351"
+  },
+  "authors": [
+    {
+      "name": "Scrow"
+    }
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "ru",
+      "name": "Русский",
+      "path": "lang/ru.json"
+    }
+  ],
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "styles": [],
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "5.2.5"
+        }
+      }
+    ]
+  },
+  "manifest": "",
+  "download": ""
+}
