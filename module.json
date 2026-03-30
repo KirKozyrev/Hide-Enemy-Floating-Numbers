@@ -2,14 +2,14 @@
   "id": "hide-enemy-floating-numbers",
   "title": "Hide Enemy Floating Numbers",
   "description": "Hide or mask floating damage/healing numbers for non-GM users based on token relationship.",
-  "version": "2.3.0",
+  "version": "2.3.1",
   "compatibility": {
     "minimum": "13",
     "verified": "13.351"
   },
   "authors": [
     {
-      "name": "Scrow"
+      "name": "Kirill Kozyrev"
     }
   ],
   "languages": [
@@ -39,6 +39,6 @@
       }
     ]
   },
-  "manifest": "",
-  "download": ""
+  "manifest": "https://raw.githubusercontent.com/KirKozyrev/Hide-Enemy-Floating-Numbers/refs/heads/master/module.json",
+  "download": "https://github.com/KirKozyrev/Hide-Enemy-Floating-Numbers/releases/download/v2.3.1/hide-enemy-floating-numbers-v2.3.1.zip"
 }
