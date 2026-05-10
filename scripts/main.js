@@ -210,11 +210,11 @@ Hooks.once("ready", () => {
     if (!getSetting("colorizeMaskedText")) return options;
 
     const next = foundry.utils.deepClone(options);
-    next.style = next.style ?? {};
+    next.textStyle = next.textStyle ?? {};
 
-    if (kind === "damage") next.style.fill = "#cc3333";
-    if (kind === "healing") next.style.fill = "#33aa55";
-    if (kind === "critical") next.style.fill = "#d4af37";
+    if (kind === "damage") next.textStyle.fill = "#cc3333";
+    if (kind === "healing") next.textStyle.fill = "#33aa55";
+    if (kind === "critical") next.textStyle.fill = "#d4af37";
 
     return next;
   }
@@ -363,7 +363,7 @@ Hooks.once("ready", () => {
         mode: getSetting("mode")
       });
 
-      if (displayMode === "hide") return;
+      if (displayMode === "hide") return Promise.resolve();
 
       if (displayMode === "maskAdvanced") {
         const masked = getAdvancedMask(token, content, options);
